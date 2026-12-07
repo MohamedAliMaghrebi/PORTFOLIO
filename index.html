@@ -1,9 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <title>Mohamed Ali Maghrebi Portfolio</title>
+    <title>Mohamed Ali Maghrebi | Embedded Systems Developer</title>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Mohamed Ali Maghrebi is an Embedded Systems Developer, Candidate to the Engineering Profession (CEP) with the OIQ, and a Canadian permanent resident open to opportunities across Canada.">
     
     <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
 
@@ -21,8 +22,6 @@
     <link rel="stylesheet" href="css/flaticon.css">
     <link rel="stylesheet" href="css/icomoon.css">
     <link rel="stylesheet" href="css/style.css">
-
-
 
 <style>
 
@@ -43,7 +42,6 @@
   margin-left: 10px;
 }
 
-
 .skill-mf .progress {
   /* background-color: #cde1f8; */
   margin: .5rem 0 1.2rem 0;
@@ -56,48 +54,28 @@
   background-color: #1E90FF;
 }
 
-
-/* Animation styles */
-#typing-animation {
-  position: relative;
-  font-size: 30px;
-  font-weight: bold;
-  color: rgb(255, 255, 255);
-  overflow: hidden;
-  white-space: nowrap;
-  animation: typing 3s steps(20, end) infinite;
+/* Responsive portfolio hero */
+#home-section .slider-text .one-third { background-position: right center !important; }
+#home-section .slider-text .one-forth { z-index: 2; }
+#home-section .hero-copy { position: relative; z-index: 2; width: 100%; max-width: 600px; padding-right: 1.25rem; }
+#home-section .hero-copy h1 { margin-top: 1rem !important; margin-bottom: 1.4rem !important; font-size: clamp(2.3rem, 5vw, 3.85rem); line-height: 1.1; }
+#home-section .hero-name-line { display: block; white-space: nowrap; }
+#home-section .hero-name-intro { color: #fff !important; }
+#home-section .hero-copy .hero-role { margin: 0 0 1rem; font-size: clamp(1.55rem, 2.8vw, 2.2rem); line-height: 1.25; }
+#home-section .hero-copy .hero-pronouns { display: inline-block; margin-left: .45rem; padding: .2rem .55rem; border: 1px solid rgba(143,170,204,.35); border-radius: 999px; color: #aabbd0; font-size: .72rem; font-weight: 500; letter-spacing: .08em; line-height: 1.4; vertical-align: middle; white-space: nowrap; }
+#home-section .hero-copy .hero-status { margin: 0 0 .65rem; font-size: clamp(1rem, 1.65vw, 1.25rem); line-height: 1.5; }
+#home-section .hero-copy .subheading { color: #1e90ff; }
+@media (max-width: 991.98px) {
+  #home-section .slider-text .one-third { background-position: center center !important; }
+  #home-section .hero-copy { max-width: 600px; margin: 0 auto; padding: 2rem 1.25rem 3rem; text-align: center; }
+  #home-section .hero-copy h1 { font-size: clamp(2.25rem, 7vw, 3.5rem); }
+  #home-section .hero-name-line { white-space: normal; }
 }
-
-#typing-animation:before {
-  content: "";
-  /* position: absolute; */
-  top: 0;
-  left: 0;
-  width: 0;
-  height: 100%;
-  background-color: #ccc;
-  animation: typing-cursor 0.5s ease-in-out infinite;
+@media (max-width: 575.98px) {
+  #home-section .hero-copy { padding-right: .75rem; padding-left: .75rem; }
+  #home-section .hero-copy h1 { font-size: clamp(2.1rem, 9vw, 3rem); }
+  #home-section .hero-copy .hero-status { font-size: 1rem; }
 }
-
-@keyframes typing {
-  from {
-    width: 0;
-  }
-  to {
-    width: 100%;
-  }
-}
-
-@keyframes typing-cursor {
-  from {
-    width: 5px;
-  }
-  to {
-    width: 0;
-  }
-}
-
-
 /* project image zoom effect */
 
 .zoom-effect {
@@ -110,8 +88,26 @@
 }
 
 
-</style>
-
+/* Consistent project grid and compact contact cards */
+.project-grid { row-gap: 2.25rem; }
+.project-grid > .project-card { min-width: 0; }
+.project-grid .blog-entry { display: flex; flex-direction: column; width: 100%; margin-bottom: 0; }
+.project-grid .block-20 { display: block; width: 100%; height: 180px; flex: 0 0 180px; background-size: cover; background-position: center; border-radius: 4px; }
+.project-grid .project-featured { background: linear-gradient(135deg, #14243a, #087e8b); color: #fff; font-size: 1.1rem; font-weight: 700; padding: 1.5rem; }
+.project-grid .project-description { width: 100%; margin-top: 1rem; }
+.project-grid .project-description .heading { min-height: 2.7em; margin-bottom: .75rem; }
+.project-grid .project-description p { margin-bottom: 0; }
+.contact-section .contact-info { align-items: stretch; }
+.contact-section .contact-info .contact-card { display: flex; flex-direction: column; align-items: center; width: 100%; min-width: 0; min-height: 15rem; padding: 1.5rem 1rem !important; }
+.contact-section .contact-info .contact-card p { width: 100%; margin-bottom: 0; overflow-wrap: anywhere; }
+.contact-section .contact-info .contact-email { display: inline-block; max-width: 100%; text-align: center; font-size: .92rem; line-height: 1.5; overflow-wrap: anywhere; word-break: normal; }
+.contact-section .contact-resume p { color: rgba(255,255,255,.7); }
+.contact-section .contact-question { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .75rem; }
+@media (max-width: 575.98px) {
+  .project-grid .project-description .heading { min-height: 0; }
+  .contact-section .contact-info .contact-card { min-height: 0; }
+  .contact-section .contact-question { flex-direction: column; }
+}</style>
 
   </head>
   <body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
@@ -141,66 +137,25 @@
 	      	<div class="overlay"></div>
 	         <div class="container">
 	          <div class="row d-md-flex no-gutters slider-text align-items-end justify-content-end" data-scrollax-parent="true">
-	          	<div class="one-third js-fullheight order-md-last img" style="background-image:url(images/bg_1.png);">
-	          	 <div class="overlay"></div>
-	          	</div>
+		<div class="one-third js-fullheight order-md-last img" style="background-image:url(images/hero-embedded-module.png);background-size:contain;background-position:center center;background-repeat:no-repeat;background-color:#000;">
+		 <div class="overlay"></div>
+		</div>
 		          <div class="one-forth d-flex  align-items-center ftco-animate" data-scrollax=" properties: { translateY: '70%' }">
-		          	<div class="text">
-		          		<span class="subheading">Hello!</span>
-			            <h1 class="mb-4 mt-3">I'm <span>Mohamed Ali MAGHREBI</span></h1>
-
-						<!-- Element to contain animated typing -->
-						<span id="typing-animation"></span>
-
-						<script>
-
-						// Initialize the typing animation
-						const typingAnimationElement = document.getElementById('typing-animation');
-
-						// Create an array of typing text
-						const typingTexts = [
-						'Engineer  ',
-						'Recently graduated  ',
-						
-						];
-
-						// Create a function to display the typing animation for a given text
-						function playTypingAnimation(text) {
-						// Loop through each character and add it to the element
-						for (let i = 0; i < text.length; i++) {
-							setTimeout(() => {
-							typingAnimationElement.textContent += text[i];
-							}, i * 200); // Increase the delay to slow down the typing animation
-						}
-
-						// Once the animation is complete, reset the text and start over
-						setTimeout(() => {
-							typingAnimationElement.textContent = '';
-							playTypingAnimation(typingTexts[(typingTexts.indexOf(text) + 1) % typingTexts.length]);
-						}, text.length * 200);
-						}
-
-						// Start the typing animation loop
-						playTypingAnimation(typingTexts[0]);
-
-						</script>
-
-						<br>
-						<br>
-			            <h2>Junior Engineer in Embedded Systems</h2>
-						<!-- <h2 class="d-flex" style="margin-bottom: 0"></h2> -->
-						<!-- <br> -->
-			            <p><a href="https://www.linkedin.com/in/mohamed-ali-maghrebi/" class="btn btn-primary py-3 px-4">LinkedIn</a> 
-							<a href="https://github.com/MohamedAliMaghrebi" class="btn btn-white btn-outline-white py-3 px-4">My works</a></p>
-		            </div>
+			<div class="text hero-copy">
+  <span class="subheading">Hello!</span>
+  <h1 class="mb-4 mt-3"><span class="hero-name-line"><span class="hero-name-intro">I'm</span> Mohamed Ali</span><span class="hero-name-line">MAGHREBI</span></h1>
+  <h2 class="hero-role">Embedded Systems Developer <span class="hero-pronouns">He/Him</span></h2>
+  <p class="hero-status">Candidate to the Engineering Profession (CEP) | OIQ</p>
+  <p class="hero-status"><strong>Canadian Permanent Resident</strong> | Open to work across Canada</p>
+  <p><a href="https://www.linkedin.com/in/mohamed-ali-maghrebi/" class="btn btn-primary py-3 px-4">LinkedIn</a>
+    <a href="#project-section" class="btn btn-white btn-outline-white py-3 px-4">Selected Projects</a></p>
+</div>
 		          </div>
-	        	</div>
+		</div>
 	        </div>
 	      </div>
 		</div>
     </section>
-
-
 
     <section class="ftco-about img ftco-section ftco-no-pb" id="about-section">
     	<div class="container">
@@ -213,51 +168,29 @@
 								<div class="row">
 									<div class="col-sm-6 col-md-5">
 									  <div class="about-img">
-										<img src="images/about-me.png" class="img-fluid rounded b-shadow-a" alt="">
+										<img src="images/about-me.png" class="img-fluid rounded b-shadow-a" alt="Portrait of Mohamed Ali Maghrebi">
 									  </div>
 									</div>
 									<!-- Details next to profile image -->
 									<div class="col-sm-6 col-md-7">
 									  <div class="about-info">
 										<p><span class="title-s">Name: </span> <span>Mohamed Ali MAGHREBI</span></p>
-										<p><span class="title-s">Title: </span> <span>Embedded Systems Engineer</span></p>
-										<p><span class="title-s">Experience: </span> <span>7 professional internships and multiple academic projects in embedded systems.</span></p>
-										<p><span class="title-s">Address: </span> <span>Quebec, Canada</span></p>
+										<p><span class="title-s">Professional status: </span> <span>Candidate to the Engineering Profession (CEP), OIQ</span></p>
+										<p><span class="title-s">Focus: </span> <span>Embedded systems, firmware and embedded software development</span></p>
+										<p><span class="title-s">Location: </span> <span>Canada</span></p>
+										<p><span class="title-s">Work status: </span> <span>Canadian permanent resident</span></p>
 									  </div>
 									</div>
 								  </div>
 
 								<div class="skill-mf">
 									<p class="title-s">Skills</p>
-									<p class="title-s">Programming Languages</p>
-									
-									<div class="skill-item">
-										<span><img src="images/c-icon.png" alt="C Icon" style="width: 30px;"> C</span> <span class="pull-right">95%</span>
-										<div class="progress">
-											<div class="progress-bar" role="progressbar" style="width: 95%;" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-										</div>
-									</div>
-
-									<div class="skill-item">
-										<span><img src="images/c++-icon.png" alt="C++ Icon" style="width: 30px;"> C++</span> <span class="pull-right">85%</span>
-										<div class="progress">
-											<div class="progress-bar" role="progressbar" style="width: 85%;" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-										</div>
-									</div>
-
-									<div class="skill-item">
-										<span><img src="images/vhdl-icon.png" alt="VHDL Icon" style="width: 30px;"> VHDL</span> <span class="pull-right">90%</span>
-										<div class="progress">
-											<div class="progress-bar" role="progressbar" style="width: 90%;" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-										</div>
-									</div>
-
-									<div class="skill-item">
-										<span><img src="images/java-icon.png" alt="Java Icon" style="width: 30px;"> Java</span> <span class="pull-right">80%</span>
-										<div class="progress">
-											<div class="progress-bar" role="progressbar" style="width: 80%;" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-										</div>
-									</div>
+									<p class="title-s">Embedded Software</p>
+									<p>C, C++, Embedded C, Python</p>
+									<p class="title-s">Embedded Platforms</p>
+									<p>ROS 2, STM32, ESP32, LPC1768, Arduino, Raspberry Pi</p>
+									<p class="title-s">Communication &amp; Systems</p>
+									<p>UART, SPI, I2C, CAN, LoRa, Linux, Git</p>
 									
 									<p class="title-s">Development Tools</p>
 									<div class="skill-item">
@@ -301,35 +234,35 @@
 								<h1 class="big">About</h1>
 								<h2 class="mb-4">About Me</h2>
 								
-								<p>Graduated in Embedded Systems Engineering and holder of a Bachelor’s degree in Electrical Engineering, I have enhanced my background through several internships, the most recent of which was in Canada. These experiences have sharpened my expertise in emerging technologies. Driven by unwavering ambition, I am determined to grow in an environment where innovation and technical complexity fuel my pursuit of excellence.</p>
+								<p>I hold a Master of Applied Science (M.Sc.A.) in Engineering from UQAR, an Engineering Degree in Electronic Systems and Communications with a specialization in Embedded Systems from ENET’Com, and a Professional Bachelor’s Degree in Electrical Engineering from ISET Radès. I am a Candidate to the Engineering Profession (CEP) with the Ordre des ingénieurs du Québec (OIQ), a Canadian permanent resident, and open to embedded systems opportunities across Canada.</p>
 								<ul class="about-info mt-4 px-md-0 px-2">
-									<p class="title-s">Professional Profile </p>
-									<li class="d-flex"><span>Profile:</span> <span>Embedded Systems Engineer </span></li>
-									<li class="d-flex"><span>Specialization:</span> <span>Embedded Systems, IoT Solutions, Hardware Design &amp; Automotive Technology</span></li> 
-									<li class="d-flex"><span>Education:</span> <span>Engineering Degree in Embedded Systems &amp; Bachelor’s in Electrical Engineering</span></li>
+									<li class="title-s list-unstyled">Professional Profile</li>
+									<li class="d-flex"><span>Profile:</span> <span>Embedded Systems Developer | CEP, OIQ</span></li>
+									<li class="d-flex"><span>Core areas:</span> <span>Firmware, embedded communications and control, hardware-software integration</span></li>
+									<li class="d-flex"><span>Work authorization:</span> <span>Canadian permanent resident</span></li>
+									<li class="d-flex"><span>Availability:</span> <span>Open to work across Canada</span></li>
+
+									<li class="title-s list-unstyled">Embedded Technologies &amp; Protocols</li>
+									<li class="d-flex"><span>Development boards:</span> <span>STM32F4, ESP32, Raspberry Pi, LPC1768, Arduino, Heltec WiFi LoRa 32</span></li>
+									<li class="d-flex"><span>Protocols:</span> <span>UART, SPI, I2C, CAN, LoRa</span></li>
+									<li class="d-flex"><span>Frameworks:</span> <span>Flask, Socket.IO</span></li>
 									
-									<p class="title-s">Embedded Technologies & Protocols </p>
-									<li class="d-flex"><span>Development Boards:</span> <span>PIC16F , Arduino, Raspberry PI, STM32F4, ESP32, ESP 8266, Heltec WiFi LoRa 32, FPGA, Mbed LPC 1768</span></li>
-									<li class="d-flex"><span>Protocols:</span> <span>UART, SPI, I2C, LoRa, CAN</span></li>
-									<li class="d-flex"><span>Frameworks:</span> <span>Flask, Socket-io</span></li>									
-									
-									<p class="title-s">Project Management </p>
+									<li class="title-s list-unstyled">Project Management</li>
 									<li class="d-flex"><span>Methodologies:</span> <span>Agile, Scrum</span></li>
-									<li class="d-flex"><span>Modeling System:</span> <span>SysML</span></li>
+									<li class="d-flex"><span>Systems modeling:</span> <span>SysML</span></li>
 									
-									<p class="title-s">Professional Qualities </p>
-									<li class="d-flex"><span>Soft Skills:</span> <span>Versatility, Flexibility, Team Spirit, Ingenuity</span></li>
-									<li class="d-flex"><span>Languages:</span> <span>French (B2), English (B2)</span></li> </ul>									
+									<li class="title-s list-unstyled">Professional Qualities</li>
+									<li class="d-flex"><span>Strengths:</span> <span>Adaptability, collaboration, problem-solving</span></li>
+									<li class="d-flex"><span>Languages:</span> <span>French (C1), English (B2)</span></li>
 								</ul>
 							</div>
 						</div>
 
-
 						<div class="counter-wrap ftco-animate d-flex mt-md-3">
 							<div class="text">
 								<p class="mb-4">
-									<span class="number" data-number="10">0</span> <span>+</span>
-									<span>&nbsp; Projects completed</span>
+									<span class="number" data-number="9">0</span> <span>+</span>
+									<span>&nbsp; Featured projects</span>
 								</p>
 								<p><a href="https://www.linkedin.com/in/mohamed-ali-maghrebi/" class="btn btn-primary py-3 px-3">LinkedIn</a></p>
 							</div>
@@ -340,8 +273,6 @@
 		</div>
     </section>
 
-
-
 	
     <section class="ftco-section ftco-no-pb" id="resume-section">
     	<div class="container">
@@ -349,7 +280,7 @@
           <div class="col-md-10 heading-section text-center ftco-animate">
           	<h1 class="big big-2">Resume</h1>
             <h2 class="mb-4">Resume</h2>
-            <p>Motivated and detail-oriented Embedded Systems Engineer with experience in IoT, hardware, and software development. Equipped with a strong foundation in embedded electronics, hardware design, and communication protocols. Recognized for an analytical approach to problem-solving and a commitment to quality and innovation. Prepared to bring technical expertise and a fresh perspective to dynamic engineering teams.</p>
+            <p>Embedded Systems Developer and Candidate to the Engineering Profession (CEP) with the Ordre des ingénieurs du Québec (OIQ). My background includes graduate engineering studies at UQAR, an engineering degree in embedded systems from ENET’Com, and a professional bachelor’s degree in electrical engineering from ISET Radès. Canadian permanent resident, open to work across Canada.</p>
           </div>
         </div>
 
@@ -362,15 +293,28 @@
 		<div class="row">
 				<div class="col-md-6">
 					<div class="resume-wrap ftco-animate">
+						<span class="date">Mar. 2026 - Sep. 2026</span>
+						<h2>R&amp;D Intern – Embedded Software Developer</h2>
+						<span class="position">Okidoo Interactif</span>
+						<div class="mt-4">
+							<p>Canada</p>
+							<ul>
+								<li>Contributed to the development and integration of an embedded communication and control module for an electric bicycle.</li>
+								<li>Worked across embedded software, hardware-software integration, communications, control, testing and validation.</li>
+								<li>Supported field interventions at public bike-share stations.</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+				<div class="col-md-6">
+					<div class="resume-wrap ftco-animate">
 						<span class="date">Apr. 2024 - Jul. 2024</span>
 						<h2>End-of-Studies Internship – Embedded Development and IoT</h2>
 						<span class="position">University of Quebec at Rimouski</span>
-						<p class="mt-4">Canada 
-							<ul>
-								<li>Designing and deploying a GPS system using LoRa technology, ensuring long-range communications, with embedded development of Heltec microcontrollers in C/C++ and optimization of wireless flows.</li>
-								<li>Developing a complete software solution, including a web interface in HTML, CSS, and JavaScript for real-time visualization, and a Flask server in Python for secure user and data management.</li>
-							</ul>
-						</p>
+						<div class="mt-4"><p>Canada</p><ul>
+								<li>Developed a GPS tracking system using LoRa and Heltec boards for long-range communication.</li>
+								<li>Built a real-time web interface and a Flask server in Python for secure user and data management.</li>
+							</ul></div>
 					</div>
 
 				</div>
@@ -378,13 +322,11 @@
 				<div class="col-md-6">
 					<div class="resume-wrap ftco-animate">
 						<span class="date">Jul. 2023 - Aug. 2023</span>
-						<h2>Engineering Internship – Embedded Hardware Development</h2>
+						<h2>Internship – Embedded Hardware Development</h2>
 						<span class="position">Chemnitz University, Germany – Research Center of Sfax, Tunisia</span>
-						<p class="mt-4">Remote 
-							<ul>
-								<li>Designing advanced printed circuit boards (PCBs) for 4-layer wireless body sensor networks and 2-layer portable sEMG devices, integrating groundbreaking innovations in the field of connected healthcare.</li>
-							</ul>
-						</p>
+						<div class="mt-4"><p>Remote</p><ul>
+								<li>Designed four-layer PCBs for wireless body sensor networks and two-layer boards for portable sEMG devices.</li>
+							</ul></div>
 					</div>
 
 				</div>
@@ -392,13 +334,12 @@
 				<div class="col-md-6">
 					<div class="resume-wrap ftco-animate">
 						<span class="date">Jun. 2023 - Jun. 2023</span>
-						<h2>Engineering Internship – Automated Testing and QA</h2>
+						<h2>Internship – Automated Testing and QA</h2>
 						<span class="position">Sagemcom</span>
-						<p class="mt-4">Tunisia 
-							<ul>
-								<li>Implementing an advanced optical system for the inspection of smart meter devices, integrating an optimized web interface in HTML, CSS, and JavaScript, while generating automated test reports via Robot Framework and Selenium, thereby ensuring the reliability of the inspected devices.</li>
-							</ul>
-						</p>
+						<div class="mt-4"><p>Tunisia</p><ul>
+								<li>Developed an optical inspection system for smart meters and a web interface for the test workflow.</li>
+								<li>Automated test execution and reporting with Robot Framework and Selenium.</li>
+							</ul></div>
 					</div>
 
 				</div>
@@ -408,11 +349,9 @@
 						<span class="date">Jun. 2022 - Jun. 2022</span>
 						<h2>Technician Internship – Network Modeling and Deployment</h2>
 						<span class="position">Intercom Technologies</span>
-						<p class="mt-4">Tunisia 
-							<ul>
-								<li>Designing and deploying a FTTH fiber optic network in two phases for distribution, integrating collective modeling and technical documentation, including the Building Sheet, in partnership with the operator Orange.</li>
-							</ul>
-						</p>
+						<div class="mt-4"><p>Tunisia</p><ul>
+								<li>Supported the design and deployment of a two-phase FTTH distribution network, including network modeling and technical documentation, in collaboration with Orange.</li>
+							</ul></div>
 					</div>
 
 				</div>
@@ -422,11 +361,9 @@
 						<span class="date">Feb. 2021 - Jun. 2021</span>
 						<h2>End-of-Studies Internship – Automation of Filtering with API</h2>
 						<span class="position">CAT/COLACEM</span>
-						<p class="mt-4">Tunisia 
-							<ul>
-								<li>Developing an automation solution for filtering using pressure sensors, integrating Grafcet, Ladder programming via Tia-Portal, API simulations, and a supervisory interface (HMI).</li>
-							</ul>
-						</p>
+						<div class="mt-4"><p>Tunisia</p><ul>
+								<li>Developed a filtration automation prototype using pressure sensors, GRAFCET, Ladder logic in TIA Portal, API simulations and an HMI.</li>
+							</ul></div>
 					</div>
 
 				</div>
@@ -436,11 +373,9 @@
 						<span class="date">Feb. 2020 - Feb. 2020</span>
 						<h2>Refinement Internship – Electrical Design and Wiring</h2>
 						<span class="position">MOTRA Electric</span>
-						<p class="mt-4">Tunisia 
-							<ul>
-								<li>Contributing to the development of electrical wiring diagrams using AutoCAD and precisely assembling an electrical cabinet.</li>
-							</ul>
-						</p>
+						<div class="mt-4"><p>Tunisia</p><ul>
+								<li>Prepared electrical wiring diagrams in AutoCAD and assembled an electrical cabinet.</li>
+							</ul></div>
 					</div>
 
 				</div>
@@ -450,11 +385,9 @@
 						<span class="date">Feb. 2019 - Feb. 2019</span>
 						<h2>Internship - Electrical Maintenance</h2>
 						<span class="position">Tunicast</span>
-						<p class="mt-4">Tunisia 
-							<ul>
+						<div class="mt-4"><p>Tunisia</p><ul>
 								<li>Explored foundry professions, diagnosed issues with electric motors, inspected installations, and repaired malfunctioning sensors.</li>
-							</ul>
-						</p>
+							</ul></div>
 					</div>
 				</div>
 				
@@ -472,159 +405,143 @@
 			<div class="row">
 				<div class="col-md-6">
 					<div class="resume-wrap ftco-animate">
-						<span class="date">Jan. 2025 – Present</span>
-						<h2>M.Sc. in Engineering – Robotics and Intelligent Systems</h2>
-						<span class="position">Université du Québec à Rimouski – UQAR, Canada</span>
-						<p class="mt-4">Status: Research-based master’s degree focused on robotic systems, embedded intelligence, and physical human–robot interaction.</p>
+						<span class="date">Jan. 2025 – Dec. 2026</span>
+						<h2>Master of Applied Science (M.Sc.A.) in Engineering</h2>
+						<span class="position">University of Quebec at Rimouski (UQAR), Canada</span>
+						<p class="mt-4">Robotics and Intelligent Systems<br>Graduated with honors.</p>
 					</div>
 				</div>				
 
-    			<div class="col-md-6">
-    				<div class="resume-wrap ftco-animate">
-    					<span class="date">Sep. 2021 – Sep. 2024</span>
-    					<h2>Engineering in Electronic Systems and Communication - Embedded Systems</h2>
-    					<span class="position">National School of Electronics and Telecommunications of Sfax - ENET’Com, Tunisia </span>
-    					<p class="mt-4">Grade: Graduated with Good Honors.</p>
-    				</div>
-    			</div>
+			<div class="col-md-6">
+				<div class="resume-wrap ftco-animate">
+					<span class="date">Sep. 2021 – Sep. 2024</span>
+						<h2>Engineering Degree in Electronic Systems and Communications – Embedded Systems</h2>
+					<span class="position">National School of Electronics and Telecommunications of Sfax (ENET’Com), Tunisia</span>
+					<p class="mt-4">Graduated with honors.</p>
+				</div>
+			</div>
 
-    			<div class="col-md-6">
-    				<div class="resume-wrap ftco-animate">
-    					<span class="date">Sep. 2018 - Jul. 2021</span>
-    					<h2>Professional Bachelor’s Degree in Electrical Engineering - Automation and Industrial Computing</h2>
-    					<span class="position">Higher Institute of Technological Studies of Rades - ISET Rades, Tunisia</span>
-    					<p class="mt-4">Grade: Graduated with Good Honors.</p>
-    				</div>
+			<div class="col-md-6">
+				<div class="resume-wrap ftco-animate">
+					<span class="date">Sep. 2018 - Jul. 2021</span>
+					<h2>Professional Bachelor’s Degree in Electrical Engineering – Automation and Industrial Computing</h2>
+					<span class="position">Higher Institute of Technological Studies of Radès (ISET Radès), Tunisia</span>
+					<p class="mt-4">Graduated with honors.</p>
+				</div>
 				</div>
 
-				<div class="col-md-6">
-    				<div class="resume-wrap ftco-animate">
-    					<span class="date">Jun. 2018</span>
-    					<h2>High School Diploma in Technical Sciences</h2>
-    					<span class="position">Mourouj 6 High School, Tunisia</span>
-    					<p class="mt-4">Grade: Graduated with Fair Honors.</p>
-    				</div>
-				</div>
-    		</div>
+				
+		</div>
 
-    		<div class="row justify-content-center mt-5">
-    			<div class="col-md-6 text-center ftco-animate">
-    				<p><a href="CV - Mohamed Ali MAGHREBI -  Ingénieur Système Embarqué.pdf" class="btn btn-primary py-4 px-5">French CV Download</a></p>
-    			</div>
-    		</div>
+		<div class="row justify-content-center mt-5">
+			<div class="col-md-6 text-center ftco-animate">
+				<p><a href="CV - Mohamed Ali MAGHREBI -  Ingénieur Système Embarqué.pdf" class="btn btn-primary py-4 px-5">Download CV (French)</a></p>
+			</div>
+		</div>
 			<div class="row justify-content-center mt-5">
-    			<div class="col-md-6 text-center ftco-animate">
-    				<p><a href="CV - Mohamed Ali MAGHREBI -  Embedded Systems Engineer.pdf" class="btn btn-primary py-4 px-5">English CV Download</a></p>
-    			</div>
-    		</div>
+			<div class="col-md-6 text-center ftco-animate">
+				<p><a href="CV - Mohamed Ali MAGHREBI -  Embedded Systems Engineer.pdf" class="btn btn-primary py-4 px-5">Download CV (English)</a></p>
+			</div>
+		</div>
     	</div>
     </section>
 
    
 
     <section class="ftco-section" id="project-section">
-      <div class="container">
-        <div class="row justify-content-center mb-5 pb-5">
-          <div class="col-md-7 heading-section text-center ftco-animate">
-            <h1 class="big big-2">Projects</h1>
-            <h2 class="mb-4">Academic Projects</h2>
-            <p>Below are the sample Data Analytics projects on SQL, Python, Power BI & ML.</p>
+  <div class="container">
+    <div class="row justify-content-center mb-5 pb-5">
+      <div class="col-md-7 heading-section text-center ftco-animate">
+        <h1 class="big big-2">Projects</h1>
+        <h2 class="mb-4">Embedded Systems Projects</h2>
+        <p>Selected work in embedded firmware, communication and connected systems.</p>
+      </div>
+    </div>
+    <div class="row project-grid">
+      <div class="col-12 col-sm-6 col-lg-4 d-flex ftco-animate project-card">
+        <article class="blog-entry">
+          <div class="block-20 project-featured d-flex align-items-center justify-content-center text-center" role="img" aria-label="ROS 2 Mecanum mobile robot research project">ROS 2<br>4-wheel Mecanum Robot</div>
+          <div class="text project-description">
+            <h3 class="heading"><a href="https://github.com/MohamedAliMaghrebi/ros2-mecanum-mobile-robot" target="_blank" rel="noopener noreferrer">Master's Project: ROS 2 Mecanum Robot</a></h3>
+            <p>Designed and validated a ROS 2 control architecture for a four-wheel Mecanum robot using Raspberry Pi and ESP32. Tested the physical platform on six closed trajectories.</p>
           </div>
-        </div>
-        <div class="row d-flex">
-          <div class="col-md-4 d-flex ftco-animate">
-          	<div class="blog-entry justify-content-end">
-              <a href="https://github.com/MohamedAliMaghrebi/Smart-Parking" class="block-20 zoom-effect" style="background-image: url('images/proj_1.png');">
-              </a>
-              <div class="text mt-3 float-right d-block">
-
-                <h3 class="heading"><a href="https://github.com/MohamedAliMaghrebi/Smart-Parking">Smart Parking</a></h3>
-                <p>Implementing a smart parking system integrating IoT sensors to optimize space management, utilizing Blynk for the user interface and ThingSpeak for data collection and analysis, thereby ensuring secure access and enhanced operational efficiency.</p>
-              </div>
-            </div>
+        </article>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-4 d-flex ftco-animate project-card">
+        <article class="blog-entry">
+          <a href="https://github.com/MohamedAliMaghrebi/Smart-Parking" class="block-20 zoom-effect" aria-label="Smart Parking project" style="background-image: url('images/proj_1.png');"></a>
+          <div class="text project-description">
+            <h3 class="heading"><a href="https://github.com/MohamedAliMaghrebi/Smart-Parking">Smart Parking</a></h3>
+            <p>Built an IoT parking prototype using connected sensors, Blynk for user interaction and ThingSpeak for telemetry and analysis.</p>
           </div>
-          <div class="col-md-4 d-flex ftco-animate">
-          	<div class="blog-entry justify-content-end">
-              <a href="https://www.linkedin.com/posts/mohamed-ali-maghrebi_smartlockersystem-endofyearproject-facialrecognition-activity-7073568726763089920-aKEB?utm_source=share&utm_medium=member_desktop" class="block-20 zoom-effect" style="background-image: url('images/proj_2.jpg');">
-              </a>
-              <div class="text mt-3 float-right d-block">
-
-                <h3 class="heading"><a href="https://www.linkedin.com/posts/mohamed-ali-maghrebi_smartlockersystem-endofyearproject-facialrecognition-activity-7073568726763089920-aKEB?utm_source=share&utm_medium=member_desktop">Smart Locker System</a></h3>
-                <p>Controlling various hardware components, such as microcontrollers, cameras, and readers, to establish secure access via facial recognition, QR codes, and RFID tags, while ensuring real-time communication through Socket.IO and Flask, guaranteeing secure activity logging in a MySQL database via phpMyAdmin, and designing an interactive user interface with HTML and CSS.</p>
-              </div>
-            </div>
+        </article>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-4 d-flex ftco-animate project-card">
+        <article class="blog-entry">
+          <a href="https://www.linkedin.com/posts/mohamed-ali-maghrebi_smartlockersystem-endofyearproject-facialrecognition-activity-7073568726763089920-aKEB?utm_source=share&amp;utm_medium=member_desktop" class="block-20 zoom-effect" aria-label="Smart Locker System project" style="background-image: url('images/proj_2.jpg');"></a>
+          <div class="text project-description">
+            <h3 class="heading"><a href="https://www.linkedin.com/posts/mohamed-ali-maghrebi_smartlockersystem-endofyearproject-facialrecognition-activity-7073568726763089920-aKEB?utm_source=share&amp;utm_medium=member_desktop">Smart Locker System</a></h3>
+            <p>Built a connected locker prototype with facial recognition, QR and RFID access, a Flask and Socket.IO backend, and MySQL activity logging.</p>
           </div>
-          <div class="col-md-4 d-flex ftco-animate">
-          	<div class="blog-entry">
-              <a href="https://www.linkedin.com/posts/mohamed-ali-maghrebi_embeddedc-keilsoftware-mbed-activity-7073262959572987904-urZ6?utm_source=share&utm_medium=member_desktop" class="block-20 zoom-effect" style="background-image: url('images/proj_3.png');">
-              </a>
-              <div class="text mt-3 float-right d-block">
-
-                <h3 class="heading"><a href="https://www.linkedin.com/posts/mohamed-ali-maghrebi_embeddedc-keilsoftware-mbed-activity-7073262959572987904-urZ6?utm_source=share&utm_medium=member_desktop">JoystickLEDs</a></h3>
-                <p>Implementing the NXP LPC1768 microcontroller in Embedded C for real-time control of LEDs via a joystick allows for familiarization with ARM Cortex-M3 registers, implementation of interrupt routines, and optimization of commands, while mastering the integration of embedded architecture.</p>
-              </div>
-            </div>
+        </article>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-4 d-flex ftco-animate project-card">
+        <article class="blog-entry">
+          <a href="https://www.linkedin.com/posts/mohamed-ali-maghrebi_embeddedc-keilsoftware-mbed-activity-7073262959572987904-urZ6?utm_source=share&amp;utm_medium=member_desktop" class="block-20 zoom-effect" aria-label="Joystick LEDs project" style="background-image: url('images/proj_3.png');"></a>
+          <div class="text project-description">
+            <h3 class="heading"><a href="https://www.linkedin.com/posts/mohamed-ali-maghrebi_embeddedc-keilsoftware-mbed-activity-7073262959572987904-urZ6?utm_source=share&amp;utm_medium=member_desktop">Joystick LEDs</a></h3>
+            <p>Programmed an NXP LPC1768 in Embedded C to control LEDs from a joystick, using ARM Cortex-M3 peripherals and interrupt routines.</p>
           </div>
-		  <div class="col-md-4 d-flex ftco-animate">
-			<div class="blog-entry">
-			<a href="https://www.linkedin.com/posts/mohamed-ali-maghrebi_applicationdevelopment-androidstudio-mobileapp-activity-7073230583924973568-Oh2Z?utm_source=share&utm_medium=member_desktop" class="block-20 zoom-effect" style="background-image: url('images/proj_4.png');">
-			</a>
-			<div class="text mt-3 float-right d-block">
-
-			  <h3 class="heading"><a href="https://www.linkedin.com/posts/mohamed-ali-maghrebi_applicationdevelopment-androidstudio-mobileapp-activity-7073230583924973568-Oh2Z?utm_source=share&utm_medium=member_desktop">TrainConnect</a></h3>
-			  <p>Designing an intuitive mobile application using Android Studio to simplify access to crucial information about train stations, including precise locations and available services.</p>
-			</div>
-		  </div>
-		</div>
-		<div class="col-md-4 d-flex ftco-animate">
-			<div class="blog-entry">
-			<a href="https://www.linkedin.com/posts/mohamed-ali-maghrebi_engineering-fpga-xilinx-activity-7073033793497919488-3Prx?utm_source=share&utm_medium=member_desktop" class="block-20 zoom-effect" style="background-image: url('images/proj_5.png');">
-			</a>
-			<div class="text mt-3 float-right d-block">
-			  <h3 class="heading"><a href="https://www.linkedin.com/posts/mohamed-ali-maghrebi_engineering-fpga-xilinx-activity-7073033793497919488-3Prx?utm_source=share&utm_medium=member_desktop">VHDL7Seg App</a></h3>
-			  <p>Creating a versatile 7-segment display application on an FPGA to achieve precise control over the display, showcasing numbers from 0 to 9 and hexadecimal characters from A to F.</p>
-			</div>
-		  </div>
-		</div>
-		<div class="col-md-4 d-flex ftco-animate">
-			<div class="blog-entry">
-			<a href="https://www.linkedin.com/posts/mohamed-ali-maghrebi_projectannouncement-engineering-androidstudio-activity-7072863893236142080-fVbl?utm_source=share&utm_medium=member_desktop" class="block-20 zoom-effect" style="background-image: url('images/proj_6.png');">
-			</a>
-			<div class="text mt-3 float-right d-block">
-
-			  <h3 class="heading"><a href="https://www.linkedin.com/posts/mohamed-ali-maghrebi_projectannouncement-engineering-androidstudio-activity-7072863893236142080-fVbl?utm_source=share&utm_medium=member_desktop">SensFire App</a></h3>
-			  <p>Developing a mobile application with Android Studio, integrating a DHT11 sensor and a Raspberry Pi microcontroller, allows for real-time monitoring of environmental parameters (temperature and humidity) via Firebase IoT, while optimizing cloud communications.</p>
-			</div>
-		  </div>
-		</div>
-        </div>
-	<br>
-		<!-- added justify-content-center to center align the last two projects -->
-		<div class="row d-flex justify-content-center">  
-			<div class="col-md-4 d-flex ftco-animate">
-				<div class="blog-entry justify-content-end">
-					<a href="https://www.linkedin.com/posts/mohamed-ali-maghrebi_project-engineering-matlab-activity-7071123245537579008-O1or?utm_source=share&utm_medium=member_desktop" class="block-20 zoom-effect" style="background-image: url('images/proj_7.png');">
-					</a>
-					<div class="text mt-3 float-right d-block">
-					  <h3 class="heading"><a href="https://www.linkedin.com/posts/mohamed-ali-maghrebi_project-engineering-matlab-activity-7071123245537579008-O1or?utm_source=share&utm_medium=member_desktop">ImagePro GUI</a></h3>
-					  <p>Creating an advanced graphical user interface in MATLAB for image processing, allowing precise and intuitive manipulation of visual data, while integrating sophisticated image processing algorithms.</p>
-					</div>
-			  </div>
-			</div>
-			<div class="col-md-4 d-flex ftco-animate">
-				<div class="blog-entry justify-content-end">
-					<a href="https://www.linkedin.com/posts/mohamed-ali-maghrebi_project-covid-activity-7024437447690203137-Y_V8?utm_source=share&utm_medium=member_desktop" class="block-20 zoom-effect" style="background-image: url('images/proj_8.png');">
-					</a>
-					<div class="text mt-3 float-right d-block">
-		
-					  <h3 class="heading"><a href="https://www.linkedin.com/posts/mohamed-ali-maghrebi_project-covid-activity-7024437447690203137-Y_V8?utm_source=share&utm_medium=member_desktop">CovidFeed App</a></h3>
-					  <p>Developing an autonomous distribution robot, controlled via a mobile application, integrating an Arduino microcontroller, a Bluetooth module, a power board for motorization, and a camera for real-time tracking. Designed to meet the requirements of contactless distribution during the COVID-19 pandemic.</p>
-					</div>
-			  </div>
-			</div>
-		 </div>
-	  </div>
-    </section>
+        </article>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-4 d-flex ftco-animate project-card">
+        <article class="blog-entry">
+          <a href="https://www.linkedin.com/posts/mohamed-ali-maghrebi_applicationdevelopment-androidstudio-mobileapp-activity-7073230583924973568-Oh2Z?utm_source=share&amp;utm_medium=member_desktop" class="block-20 zoom-effect" aria-label="TrainConnect project" style="background-image: url('images/proj_4.png');"></a>
+          <div class="text project-description">
+            <h3 class="heading"><a href="https://www.linkedin.com/posts/mohamed-ali-maghrebi_applicationdevelopment-androidstudio-mobileapp-activity-7073230583924973568-Oh2Z?utm_source=share&amp;utm_medium=member_desktop">TrainConnect</a></h3>
+            <p>Designed an Android app that helps users find train-station locations and available passenger services.</p>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-4 d-flex ftco-animate project-card">
+        <article class="blog-entry">
+          <a href="https://www.linkedin.com/posts/mohamed-ali-maghrebi_engineering-fpga-xilinx-activity-7073033793497919488-3Prx?utm_source=share&amp;utm_medium=member_desktop" class="block-20 zoom-effect" aria-label="VHDL seven-segment display project" style="background-image: url('images/proj_5.png');"></a>
+          <div class="text project-description">
+            <h3 class="heading"><a href="https://www.linkedin.com/posts/mohamed-ali-maghrebi_engineering-fpga-xilinx-activity-7073033793497919488-3Prx?utm_source=share&amp;utm_medium=member_desktop">VHDL 7-Segment Display</a></h3>
+            <p>Developed a VHDL-based FPGA display for digits 0–9 and hexadecimal characters A–F.</p>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-4 d-flex ftco-animate project-card">
+        <article class="blog-entry">
+          <a href="https://www.linkedin.com/posts/mohamed-ali-maghrebi_projectannouncement-engineering-androidstudio-activity-7072863893236142080-fVbl?utm_source=share&amp;utm_medium=member_desktop" class="block-20 zoom-effect" aria-label="SensFire IoT app project" style="background-image: url('images/proj_6.png');"></a>
+          <div class="text project-description">
+            <h3 class="heading"><a href="https://www.linkedin.com/posts/mohamed-ali-maghrebi_projectannouncement-engineering-androidstudio-activity-7072863893236142080-fVbl?utm_source=share&amp;utm_medium=member_desktop">SensFire App</a></h3>
+            <p>Built an Android and Firebase IoT app to monitor temperature and humidity from a DHT11 sensor connected to a Raspberry Pi.</p>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-4 d-flex ftco-animate project-card">
+        <article class="blog-entry">
+          <a href="https://www.linkedin.com/posts/mohamed-ali-maghrebi_project-engineering-matlab-activity-7071123245537579008-O1or?utm_source=share&amp;utm_medium=member_desktop" class="block-20 zoom-effect" aria-label="ImagePro GUI project" style="background-image: url('images/proj_7.png');"></a>
+          <div class="text project-description">
+            <h3 class="heading"><a href="https://www.linkedin.com/posts/mohamed-ali-maghrebi_project-engineering-matlab-activity-7071123245537579008-O1or?utm_source=share&amp;utm_medium=member_desktop">ImagePro GUI</a></h3>
+            <p>Created a MATLAB GUI for image processing and visual data manipulation.</p>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-4 d-flex ftco-animate project-card">
+        <article class="blog-entry">
+          <a href="https://www.linkedin.com/posts/mohamed-ali-maghrebi_project-covid-activity-7024437447690203137-Y_V8?utm_source=share&amp;utm_medium=member_desktop" class="block-20 zoom-effect" aria-label="CovidFeed contactless delivery project" style="background-image: url('images/proj_8.png');"></a>
+          <div class="text project-description">
+            <h3 class="heading"><a href="https://www.linkedin.com/posts/mohamed-ali-maghrebi_project-covid-activity-7024437447690203137-Y_V8?utm_source=share&amp;utm_medium=member_desktop">CovidFeed App</a></h3>
+            <p>Developed a mobile interface for a contactless delivery prototype using Arduino, Bluetooth, motor control and a camera for live monitoring.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
 
 	<section class="ftco-section ftco-no-pt ftco-no-pb ftco-counter img" id="section-counter">
       <div class="container">
@@ -632,7 +549,7 @@
           <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
             <div class="block-18">
               <div class="text">
-                <strong class="number" data-number="7">0</strong>
+                <strong class="number" data-number="8">0</strong>
                 <span>Professional Internships</span>
               </div>
             </div>
@@ -640,8 +557,8 @@
           <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
             <div class="block-18">
               <div class="text">
-                <strong class="number" data-number="10">0</strong>
-                <span>Academic Projects</span>
+                <strong class="number" data-number="9">0</strong>
+                <span>Featured Projects</span>
               </div>
             </div>
           </div>
@@ -656,8 +573,8 @@
 		  <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
             <div class="block-18">
               <div class="text">
-                <strong class="number" data-number="19">0</strong>
-                <span>Years of Education</span>
+                <strong class="number" data-number="2">0</strong>
+                <span>Years in Master’s Program</span>
               </div>
             </div>
           </div>
@@ -668,8 +585,8 @@
 			<!-- <div class="container"> -->
 				<div class="row justify-content-center">
 					<div class="col-md-7 ftco-animate text-center">
-						<h2>More projects on<span> Github  </span> </h2>
-						<div class="heading"> <h4>I enjoy solving technical challenges and uncovering insights through innovative embedded solutions</h4>
+						<h2>More embedded systems projects on<span> GitHub</span></h2>
+						<div class="heading"> <h4>Explore selected work in embedded firmware, connected systems, testing and control.</h4>
 						<br>
 						<p><a href="https://github.com/MohamedAliMaghrebi" class="btn btn-primary py-3 px-5">GitHub</a></p>
 						</div>
@@ -679,78 +596,66 @@
 		</div>
 	</section>
 
+    <section class="ftco-section contact-section" id="contact-section">
+  <div class="container">
+    <div class="row justify-content-center mb-5 pb-3">
+      <div class="col-md-7 heading-section text-center ftco-animate">
+        <h1 class="big big-2">Contact</h1>
+        <h2 class="mb-4">Contact Me</h2>
+        <p>Below are the details to reach out to me!</p>
+      </div>
+    </div>
 
-
-    <section class="ftco-section contact-section ftco-no-pb" id="contact-section">
-      <div class="container">
-      	<div class="row justify-content-center mb-5 pb-3">
-          <div class="col-md-7 heading-section text-center ftco-animate">
-            <h1 class="big big-2">Contact</h1>
-            <h2 class="mb-4">Contact Me</h2>
-            <p>Below are the details to reach out to me!</p>
-          </div>
+    <div class="row contact-info mb-4">
+      <div class="col-12 col-sm-6 col-lg-4 d-flex ftco-animate">
+        <div class="align-self-stretch box contact-card text-center">
+          <div class="icon d-flex align-items-center justify-content-center"><span class="icon-map-signs"></span></div>
+          <h3 class="mb-3">Location</h3>
+          <p>Canada</p>
         </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-4 d-flex ftco-animate">
+        <div class="align-self-stretch box contact-card text-center">
+          <div class="icon d-flex align-items-center justify-content-center"><span class="icon-phone2"></span></div>
+          <h3 class="mb-3">Contact Number</h3>
+          <p><a href="tel:+15816722122">+1 (581) 672-2122</a></p>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-4 d-flex ftco-animate">
+        <div class="align-self-stretch box contact-card text-center">
+          <div class="icon d-flex align-items-center justify-content-center"><span class="icon-paper-plane"></span></div>
+          <h3 class="mb-3">Email Address</h3>
+          <p><a class="contact-email" href="mailto:maghrebi.mohamedali@gmail.com">maghrebi.mohamedali<wbr>@gmail.com</a></p>
+        </div>
+      </div>
+    </div>
 
-        <div class="row d-flex contact-info mb-5">
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-map-signs"></span>
-          		</div>
-          		<h3 class="mb-4">Address</h3>
-	            <p>Quebec, Canada</p>
-	          </div>
-          </div>
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-phone2"></span>
-          		</div>
-          		<h3 class="mb-4">Contact Number</h3>
-	            <p><a href="tel://0021654615475">+1 (581) 672-2122</a></p>
-	          </div>
-          </div>
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-paper-plane"></span>
-          		</div>
-          		<h3 class="mb-4">Email Address</h3>
-	            <p><a href="mailto:maghrebi.mohamedali@gmail">maghrebi.mohamedali@gmail.com</a></p>
-	          </div>
-          </div>
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-globe"></span>
-          		</div>
-          		<h3 class="mb-4">Download Resume</h3>
-	            <p><a href="CV - Mohamed Ali MAGHREBI -  Embedded Systems Engineer.pdf">resumelink</a></p>
-	          </div>
-          </div>
+    <div class="row justify-content-center contact-resume mb-5">
+      <div class="col-auto text-center">
+        <p class="mb-3">Download my resume</p>
+        <a href="CV - Mohamed Ali MAGHREBI -  Embedded Systems Engineer.pdf" class="btn btn-primary py-3 px-5" download>Download English CV</a>
+      </div>
+    </div>
 
-		  <div class="container">
-			<br>
-			<br>
-			<div class="row justify-content-center">
-				<div class="col-md-7 ftco-animate text-center">
-					
-					<h2>Have a<span> Question?  </span> <a href="https://docs.google.com/forms/d/e/1FAIpQLSer1ihytxWe41-tFQjyDyHoTc6VtPnQJQ4dvo2xMUhh2Wj4yg/viewform?usp=sf_link" class="btn btn-primary py-3 px-5">Click Here</a> </h2>
-				</div>
-			</div>
-				<br>
-					<ul class="ftco-footer-social list-unstyled d-flex justify-content-center align-items-center mb-0">
-					  <li class="ftco-animate normal-txt">Find me on  </li>
-					  <li class="ftco-animate"><a href="https://www.linkedin.com/in/mohamed-ali-maghrebi/"><span class="icon-linkedin"></span></a></li>  
-					  <li class="ftco-animate"><a href="https://wa.me/+21654615475"><span class="icon-whatsapp"></span></a></li>
-					  <li class="ftco-animate"><a href="https://www.facebook.com/daly.maghrebi/"><span class="icon-facebook"></span></a></li>
-				      <li class="ftco-animate"><a href="https://www.instagram.com/mohamed_ali_maghrebi/"><span class="icon-instagram"></span></a></li>
-					</ul>
-				<br>
-		   </div>
-   </div>
- </section>
+    <div class="row justify-content-center">
+      <div class="col-md-8 ftco-animate text-center">
+        <h2 class="contact-question">Have a Question? <a href="https://docs.google.com/forms/d/e/1FAIpQLSer1ihytxWe41-tFQjyDyHoTc6VtPnQJQ4dvo2xMUhh2Wj4yg/viewform?usp=sf_link" class="btn btn-primary py-3 px-5">Click Here</a></h2>
+      </div>
+    </div>
 
+    <div class="row justify-content-center mt-4 mb-5">
+      <div class="col-12">
+        <ul class="ftco-footer-social list-unstyled d-flex justify-content-center align-items-center mb-0">
+          <li class="ftco-animate normal-txt">Find me on</li>
+          <li class="ftco-animate"><a href="https://www.linkedin.com/in/mohamed-ali-maghrebi/"><span class="icon-linkedin"></span></a></li>
+          <li class="ftco-animate"><a href="https://wa.me/15816722122" aria-label="WhatsApp"><span class="icon-whatsapp"></span></a></li>
+          <li class="ftco-animate"><a href="https://www.facebook.com/daly.maghrebi/"><span class="icon-facebook"></span></a></li>
+          <li class="ftco-animate"><a href="https://www.instagram.com/mohamed_ali_maghrebi/"><span class="icon-instagram"></span></a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
 
  
 	
@@ -767,10 +672,8 @@
 		</div>
 	  </footer>
 
-
   <!-- loader -->
   <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
-
 
   <script src="js/jquery.min.js"></script>
   <script src="js/jquery-migrate-3.0.1.min.js"></script>
@@ -786,6 +689,7 @@
   <script src="js/scrollax.min.js"></script>
   
   <script src="js/main.js"></script>
+
     
   </body>
 </html>

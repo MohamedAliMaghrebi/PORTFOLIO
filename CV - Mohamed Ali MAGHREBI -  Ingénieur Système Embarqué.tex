@@ -1,0 +1,137 @@
+\documentclass[9pt,letterpaper]{article}
+\usepackage[letterpaper,top=0.42in,bottom=0.42in,left=0.62in,right=0.62in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\definecolor{navy}{HTML}{17344F}
+\definecolor{muted}{HTML}{4D5965}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\small\color{muted}Mohamed Ali Maghrebi \;|\; Développeur en systèmes embarqués \;|\; \thepage}
+\setlength{\footskip}{18pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5pt}
+\urlstyle{same}
+\hypersetup{pdftitle={Mohamed Ali Maghrebi - Développeur en systèmes embarqués},pdfauthor={Mohamed Ali Maghrebi},pdfsubject={Systèmes embarqués, firmware, IoT et électronique}}
+\setlist[itemize]{leftmargin=1.25em,itemsep=0.5pt,topsep=1pt,parsep=0pt,partopsep=0pt}
+\titleformat{\section}{\large\bfseries\color{navy}}{}{0pt}{}[\vspace{-2pt}\color{navy}\titlerule]
+\titlespacing*{\section}{0pt}{5pt}{2pt}
+\newcommand{\role}[4]{\textbf{#1}\hfill{\small\color{muted}#2}\\[-2pt]\textit{#3}\hfill{\small\color{muted}#4}\\[-4pt]}
+\newcommand{\project}[2]{\textbf{#1}\hfill{\small\color{muted}#2}\\[-2pt]}
+\newcommand{\skill}[2]{\textbf{#1 :} #2\\}
+\begin{document}
+
+\begin{center}
+{\LARGE\bfseries\color{navy} MOHAMED ALI MAGHREBI}\\[2pt]
+{\large\bfseries DÉVELOPPEUR EN SYSTÈMES EMBARQUÉS}\\[2pt]
+C/C++ embarqué \textbar{} Développement firmware \textbar{} Connectivité IoT \textbar{} Intégration matériel--logiciel\\[4pt]
+Ottawa, Ontario, Canada \textbar{} +1 (581) 672-2122\\
+\href{mailto:maghrebi.mohamedali@gmail.com}{maghrebi.mohamedali@gmail.com}\\[2pt]
+\href{https://www.linkedin.com/in/mohamed-ali-maghrebi/}{LinkedIn} \textbar{}
+\href{https://github.com/MohamedAliMaghrebi}{GitHub} \textbar{}
+\href{https://mohamedalimaghrebi.github.io/PORTFOLIO/}{Portfolio}\\[2pt]
+\textcolor{muted}{Résident permanent du Canada \textbar{} Candidat à la profession d'ingénieur (CPI), OIQ}
+\end{center}
+\vspace{-5pt}
+
+\section{Profil professionnel}
+Développeur en systèmes embarqués ayant une formation de deuxième cycle en robotique et systèmes intelligents, ainsi qu'une formation en systèmes électroniques et technologies embarquées. Expérience pratique acquise dans le cadre de mandats de R-D et de stages techniques au Canada, en Allemagne et en Tunisie, notamment en programmation de firmware, communications sans fil, intégration de capteurs, conception de circuits imprimés, automatisation industrielle et tests automatisés. Capacité à contribuer aux différentes étapes du développement, de la conception technique et de l'implémentation à l'intégration matériel--logiciel, au dépannage et à la validation. À la recherche d'occasions en développement de logiciels embarqués, firmware et IoT au Canada.
+
+\section{Compétences techniques}
+\skill{Programmation}{C, C++, C embarqué, Python, VHDL}
+\skill{Plateformes embarquées}{STM32, ESP32, Raspberry Pi, Raspberry Pi Pico (RP2040), LPC1768, Arduino, PIC16, Heltec WiFi LoRa 32}
+\skill{Interfaces de communication}{UART, SPI, I2C, CAN, LoRa, GPS/GNSS}
+\skill{Développement embarqué}{Développement de firmware, intégration de capteurs, commande de moteurs, conception de circuits imprimés (PCB), intégration matériel--logiciel, débogage, tests et validation}
+\skill{Outils de développement}{STM32CubeIDE, Keil, Pico SDK, Altium Designer, Proteus, TIA Portal, AutoCAD, ModelSim, Xilinx, Git, Linux}
+\skill{Logiciels et outils de test}{Python/Flask, Socket.IO, Robot Framework, Selenium, MySQL, Firebase, HTML, CSS, JavaScript, Android Studio}
+\skill{Autres outils et environnements}{MATLAB, LabVIEW, ROS 2, Gazebo}
+
+\section{Expérience professionnelle}
+\role{Okidoo Interactif}{Mars 2026 -- Sept. 2026}{Stagiaire en R-D -- Développement logiciel embarqué}{Canada}
+\begin{itemize}
+\item Contribution au développement et à l'intégration d'un module embarqué de communication et de commande pour un vélo électrique.
+\item Participation aux travaux sur le logiciel embarqué, les fonctions de communication, la commande, l'intégration matériel--logiciel, les tests et la validation.
+\item Soutien aux interventions techniques sur le terrain dans des stations de vélos en libre-service.
+\end{itemize}
+
+\role{Université du Québec à Rimouski (UQAR)}{Avr. 2024 -- Juill. 2024}{Stagiaire en systèmes embarqués et IoT -- Projet de fin d'études}{Canada}
+\begin{itemize}
+\item Développement d'un prototype de géolocalisation utilisant des cartes Heltec et la communication sans fil LoRa.
+\item Programmation du firmware en C/C++ embarqué et développement d'une plateforme de géolocalisation en temps réel avec Python/Flask et une interface Web.
+\end{itemize}
+
+\role{Université de Chemnitz / Centre de recherche de Sfax (CRNS)}{Juill. 2023 -- Août 2023}{Stagiaire en développement matériel -- Dispositifs à biocapteurs connectés}{Allemagne / Tunisie}
+\begin{itemize}
+\item Conception de circuits imprimés à quatre couches pour des réseaux de capteurs corporels sans fil et de cartes à deux couches pour des dispositifs sEMG portables.
+\item Contribution à l'intégration de biocapteurs dans des prototypes de dispositifs embarqués connectés.
+\end{itemize}
+
+\role{SAGEMCOM}{Juin 2023}{Stagiaire en automatisation et assurance qualité -- Tests de compteurs intelligents}{Tunisie}
+\begin{itemize}
+\item Contribution à un système d'inspection optique de compteurs intelligents et à une interface Web pour le processus de test.
+\item Automatisation de l'exécution des tests fonctionnels et de la génération de rapports avec Robot Framework et Selenium.
+\end{itemize}
+
+\newpage
+\section{Expérience professionnelle (suite)}
+\role{Intercom Technologies}{Juin 2022 -- Juill. 2022}{Stagiaire en planification de réseaux FTTH}{Tunisie}
+\begin{itemize}
+\item Participation à la planification d'un réseau de fibre optique jusqu'au domicile (FTTH) en deux phases pour Orange France, avec préparation de la documentation technique et des schémas de déploiement.
+\end{itemize}
+
+\role{CAT / COLACEM}{Févr. 2021 -- Juin 2021}{Stagiaire de fin d'études -- Automatisation d'un procédé de filtration industrielle}{Tunisie}
+\begin{itemize}
+\item Développement d'un prototype d'automatisation d'un procédé de filtration industrielle à l'aide de capteurs de pression, de séquences GRAFCET et de logique Ladder sous TIA Portal.
+\item Mise en place d'une simulation API et d'une interface homme-machine (IHM) pour la supervision et la commande du procédé.
+\end{itemize}
+
+\role{MOTRA Electric}{Févr. 2020}{Stagiaire -- Conception et câblage électriques}{Tunisie}
+\begin{itemize}
+\item Préparation de schémas de câblage électrique sous AutoCAD et participation à l'assemblage d'une armoire électrique.
+\end{itemize}
+
+\role{Tunicast}{Févr. 2019}{Stagiaire -- Maintenance électrique}{Tunisie}
+\begin{itemize}
+\item Participation aux activités de maintenance électrique, au dépannage de moteurs électriques, aux inspections d'installations et au diagnostic de capteurs.
+\end{itemize}
+
+\section{Projets sélectionnés}
+\project{Robot mobile omnidirectionnel à quatre roues Mecanum -- Projet de maîtrise}{2025 -- 2026}
+Développement et essais d'un prototype de robot mobile omnidirectionnel à quatre roues. Les travaux ont porté sur la modélisation cinématique, l'intégration de la commande des moteurs, l'étalonnage de l'odométrie et la validation physique de six trajectoires fermées.\\
+\textit{Technologies : ROS 2, C++, Python, Linux, Raspberry Pi, ESP32.}
+\href{https://github.com/MohamedAliMaghrebi/ros2-mecanum-mobile-robot}{Dépôt du projet sur GitHub}
+
+\project{Casier intelligent -- Contrôle d'accès connecté}{2022 -- 2023}
+Développement d'un prototype de casier basé sur ESP32 combinant la reconnaissance faciale, l'accès par code QR et RFID, un serveur Flask, la communication Socket.IO et le stockage de données MySQL.\\
+\textit{Technologies : ESP32, C/C++ embarqué, Python, Flask, Socket.IO, MySQL.}
+
+\project{Système de stationnement intelligent IoT}{2023}
+Développement d'un prototype de stationnement basé sur des capteurs pour détecter la disponibilité des places et afficher les informations en temps réel dans une interface de supervision en ligne.\\
+\textit{Technologies : capteurs IoT, Blynk, ThingSpeak.}
+
+\section{Formation}
+\textbf{Maîtrise en sciences appliquées (M.Sc.A.) en génie}\\
+Université du Québec à Rimouski (UQAR), Canada \hfill {\small\color{muted}Janv. 2025 -- Déc. 2026}\\
+Concentration : Robotique et systèmes intelligents \textbar{} Diplôme obtenu avec distinction.
+
+\vspace{3pt}
+\textbf{Diplôme national d'ingénieur en systèmes électroniques et communications -- Systèmes embarqués}\\
+École nationale d'électronique et des télécommunications de Sfax (ENET'Com), Tunisie \hfill {\small\color{muted}2021 -- 2024}\\
+Programme accrédité EUR-ACE\textsuperscript{\textregistered} et CTI \textbar{} Diplôme obtenu avec distinction.
+
+\vspace{3pt}
+\textbf{Licence appliquée en génie électrique -- Automatique et informatique industrielle}\\
+Institut supérieur des études technologiques de Radès (ISET Radès), Tunisie \hfill {\small\color{muted}2018 -- 2021}\\
+Diplôme obtenu avec distinction.
+
+\section{Langues}
+Français (C1) \textbar{} Anglais (B2)
+
+\end{document}
